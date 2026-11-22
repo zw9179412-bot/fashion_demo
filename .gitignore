@@ -1,0 +1,7 @@
+weights/
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+results/custom/
+*.part

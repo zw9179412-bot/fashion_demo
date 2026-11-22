@@ -1,0 +1,52 @@
+[
+  {
+    "file": "01_street_bag.jpg",
+    "author": "Alana Sousa",
+    "source_page": "https://www.pexels.com/photo/stylish-woman-with-bag-standing-on-street-6707837/",
+    "download_url": "https://images.pexels.com/photos/6707837/pexels-photo-6707837.jpeg?auto=compress&cs=tinysrgb&h=1000",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "changes": "Resized and JPEG re-encoded for course inference; no endorsement implied.",
+    "sha256": "d6e79fc5fde01fe3fb39e91b29f16cb77e469b719400d1796e3870de016a36f8"
+  },
+  {
+    "file": "02_dress.jpg",
+    "author": "Ceng Ismail",
+    "source_page": "https://www.pexels.com/photo/woman-wearing-a-dress-standing-on-the-street-6181981/",
+    "download_url": "https://images.pexels.com/photos/6181981/pexels-photo-6181981.jpeg?auto=compress&cs=tinysrgb&h=1000",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "changes": "Resized and JPEG re-encoded for course inference; no endorsement implied.",
+    "sha256": "7f56820dcae649a2be5c1479ac6127b070bc120cfeeb3abda5ebb95f8deef13b"
+  },
+  {
+    "file": "03_street_outfit.jpg",
+    "author": "Wan Mohammad Aliff",
+    "source_page": "https://www.pexels.com/photo/woman-posing-on-street-5365475/",
+    "download_url": "https://images.pexels.com/photos/5365475/pexels-photo-5365475.jpeg?auto=compress&cs=tinysrgb&h=1000",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "changes": "Resized and JPEG re-encoded for course inference; no endorsement implied.",
+    "sha256": "952a714efadb91684a7f4544f0b8f9a66d4f7ac80c359732cf06c9c91d0e3118"
+  },
+  {
+    "file": "04_studio_suit.jpg",
+    "author": "Helmy Zairy",
+    "source_page": "https://www.pexels.com/photo/studio-shoot-of-a-man-wearing-a-tie-and-suit-20243868/",
+    "download_url": "https://images.pexels.com/photos/20243868/pexels-photo-20243868.jpeg?auto=compress&cs=tinysrgb&h=1000",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "changes": "Resized and JPEG re-encoded for course inference; no endorsement implied.",
+    "sha256": "3bf54ec6127a26a284960ac4abbaadf65456b778fa537928e4e91375cdeb9eb6"
+  },
+  {
+    "file": "05_outdoor_suit.jpg",
+    "author": "Gideon Majambe",
+    "source_page": "https://www.pexels.com/photo/elegant-man-in-a-suit-standing-outdoors-15522690/",
+    "download_url": "https://images.pexels.com/photos/15522690/pexels-photo-15522690.jpeg?auto=compress&cs=tinysrgb&h=1000",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "changes": "Resized and JPEG re-encoded for course inference; no endorsement implied.",
+    "sha256": "8f9c9155fceae10a633ca1dcbbda186903838407e6583db1e45ae4001ad91de4"
+  }
+]

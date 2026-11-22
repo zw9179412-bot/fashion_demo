@@ -1,0 +1,99 @@
+{
+  "input_sha256": "b45a80eab5040fb7eb4bbcaabc038d7db7ac14a5445288973e55d017ae271429",
+  "width": 800,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 0.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": "DeepLabV3_ResNet50_COCO_WITH_VOC_LABELS_V1"
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 560.5433999880916,
+    "parsing_ms": 859.4718000094872,
+    "baseline_ms": 1538.319200000842,
+    "pipeline_ms": 1577.4684000061825
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.9996367692947388,
+      "box": [
+        194.49508666992188,
+        94.28227233886719,
+        634.9020385742188,
+        993.4228515625
+      ]
+    },
+    {
+      "label_id": 32,
+      "label": "tie",
+      "score": 0.9635615944862366,
+      "box": [
+        361.5295104980469,
+        301.32830810546875,
+        412.94451904296875,
+        549.1921997070312
+      ]
+    },
+    {
+      "label_id": 32,
+      "label": "tie",
+      "score": 0.5469620227813721,
+      "box": [
+        367.4807434082031,
+        249.89285278320312,
+        420.0230712890625,
+        651.71435546875
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 158310
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 53519
+    }
+  ],
+  "clothing_area_ratio": 0.26478625,
+  "condition": "original",
+  "prediction_consistency_iou": 1.0,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 1.0,
+    "Pants": 1.0
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

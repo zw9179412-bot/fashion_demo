@@ -1,0 +1,100 @@
+{
+  "input_sha256": "f9ccd631248895d4d9b45ce8e4c182b542929eb8f362b90a0f0928bdf46abfb8",
+  "width": 667,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 0.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": "DeepLabV3_ResNet50_COCO_WITH_VOC_LABELS_V1"
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 619.8407000047155,
+    "parsing_ms": 799.4789000076707,
+    "baseline_ms": 1610.4276000114623,
+    "pipeline_ms": 1509.5476999995299
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.9982767105102539,
+      "box": [
+        125.93292236328125,
+        183.68084716796875,
+        621.5257568359375,
+        998.0195922851562
+      ]
+    },
+    {
+      "label_id": 31,
+      "label": "handbag",
+      "score": 0.9941849112510681,
+      "box": [
+        129.64218139648438,
+        562.1583251953125,
+        391.87237548828125,
+        875.0939331054688
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 5927
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 84706
+    },
+    {
+      "id": 10,
+      "name": "Right-shoe",
+      "pixels": 3505
+    },
+    {
+      "id": 16,
+      "name": "Bag",
+      "pixels": 57629
+    }
+  ],
+  "clothing_area_ratio": 0.22753673163418292,
+  "condition": "original",
+  "prediction_consistency_iou": 1.0,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 1.0,
+    "Pants": 1.0,
+    "Right-shoe": 1.0,
+    "Bag": 1.0
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

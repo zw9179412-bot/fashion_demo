@@ -1,0 +1,89 @@
+{
+  "input_sha256": "68e69210d6f90600b6ad1babad21fbdc0ee1d62ed3a374e14d4e2a679e0ca40d",
+  "width": 666,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 0.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": "DeepLabV3_ResNet50_COCO_WITH_VOC_LABELS_V1"
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 625.945200008573,
+    "parsing_ms": 785.1592000079108,
+    "baseline_ms": 1721.5962999907788,
+    "pipeline_ms": 1488.1923999928404
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.999021053314209,
+      "box": [
+        237.5498504638672,
+        302.5934143066406,
+        415.25091552734375,
+        949.3396606445312
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 1,
+      "name": "Hat",
+      "pixels": 5945
+    },
+    {
+      "id": 7,
+      "name": "Dress",
+      "pixels": 43945
+    },
+    {
+      "id": 8,
+      "name": "Belt",
+      "pixels": 4
+    },
+    {
+      "id": 10,
+      "name": "Right-shoe",
+      "pixels": 832
+    }
+  ],
+  "clothing_area_ratio": 0.07616516516516517,
+  "condition": "original",
+  "prediction_consistency_iou": 1.0,
+  "per_class_prediction_consistency_iou": {
+    "Hat": 1.0,
+    "Dress": 1.0,
+    "Belt": 1.0,
+    "Right-shoe": 1.0
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

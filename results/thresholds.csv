@@ -1,0 +1,16 @@
+﻿image_id,threshold,targets,person
+01_street_bag,0.3,2,1
+01_street_bag,0.5,2,1
+01_street_bag,0.7,2,1
+02_dress,0.3,2,2
+02_dress,0.5,1,1
+02_dress,0.7,1,1
+03_street_outfit,0.3,5,2
+03_street_outfit,0.5,2,1
+03_street_outfit,0.7,2,1
+04_studio_suit,0.3,3,1
+04_studio_suit,0.5,3,1
+04_studio_suit,0.7,2,1
+05_outdoor_suit,0.3,2,1
+05_outdoor_suit,0.5,2,1
+05_outdoor_suit,0.7,2,1

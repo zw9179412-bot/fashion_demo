@@ -1,0 +1,88 @@
+{
+  "input_sha256": "b45a80eab5040fb7eb4bbcaabc038d7db7ac14a5445288973e55d017ae271429",
+  "width": 800,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 3.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": null
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 527.9612000013003,
+    "parsing_ms": 841.6298000083771,
+    "baseline_ms": null,
+    "pipeline_ms": 1535.383800001
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.9996871948242188,
+      "box": [
+        195.07301330566406,
+        88.39309692382812,
+        632.3378295898438,
+        996.9002075195312
+      ]
+    },
+    {
+      "label_id": 32,
+      "label": "tie",
+      "score": 0.984031081199646,
+      "box": [
+        363.75238037109375,
+        302.53106689453125,
+        418.2823181152344,
+        484.0918273925781
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 158997
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 53017
+    }
+  ],
+  "clothing_area_ratio": 0.2650175,
+  "condition": "blur_30",
+  "prediction_consistency_iou": 0.9811038170673481,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 0.9853650600977332,
+    "Pants": 0.9768425740369628
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

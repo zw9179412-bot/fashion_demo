@@ -1,0 +1,111 @@
+{
+  "input_sha256": "f9ccd631248895d4d9b45ce8e4c182b542929eb8f362b90a0f0928bdf46abfb8",
+  "width": 667,
+  "height": 1000,
+  "brightness": 0.4,
+  "blur_sigma": 0.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": null
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 618.8300000067102,
+    "parsing_ms": 806.7616000043927,
+    "baseline_ms": null,
+    "pipeline_ms": 1513.4950999927241
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.9977040886878967,
+      "box": [
+        130.7974853515625,
+        191.14993286132812,
+        622.3687133789062,
+        1000.0
+      ]
+    },
+    {
+      "label_id": 31,
+      "label": "handbag",
+      "score": 0.9879047870635986,
+      "box": [
+        131.99464416503906,
+        563.2508544921875,
+        395.3315124511719,
+        873.0946655273438
+      ]
+    },
+    {
+      "label_id": 31,
+      "label": "handbag",
+      "score": 0.517376720905304,
+      "box": [
+        114.3513412475586,
+        554.7120361328125,
+        292.287109375,
+        828.8323364257812
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 9328
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 87542
+    },
+    {
+      "id": 10,
+      "name": "Right-shoe",
+      "pixels": 4983
+    },
+    {
+      "id": 16,
+      "name": "Bag",
+      "pixels": 50428
+    }
+  ],
+  "clothing_area_ratio": 0.22830734632683658,
+  "condition": "dark_04",
+  "prediction_consistency_iou": 0.7242956772836301,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 0.512042818911686,
+    "Pants": 0.9236129723934602,
+    "Right-shoe": 0.594290007513148,
+    "Bag": 0.8672369103162261
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

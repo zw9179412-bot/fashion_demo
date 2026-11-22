@@ -1,0 +1,100 @@
+{
+  "input_sha256": "c1cb8ec3390e8ef28c6a1e69d0ad1f0c4fff3f99a489c4980f2ce5222a9f018c",
+  "width": 667,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 3.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": null
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 637.9216000059387,
+    "parsing_ms": 852.7241999981925,
+    "baseline_ms": null,
+    "pipeline_ms": 1590.0049999909243
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.9994569420814514,
+      "box": [
+        177.5551300048828,
+        104.52958679199219,
+        619.4786987304688,
+        975.9407958984375
+      ]
+    },
+    {
+      "label_id": 32,
+      "label": "tie",
+      "score": 0.9917090535163879,
+      "box": [
+        273.1177062988281,
+        343.3970031738281,
+        360.4371643066406,
+        692.543212890625
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 167341
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 45988
+    },
+    {
+      "id": 8,
+      "name": "Belt",
+      "pixels": 1181
+    },
+    {
+      "id": 17,
+      "name": "Scarf",
+      "pixels": 9301
+    }
+  ],
+  "clothing_area_ratio": 0.3355487256371814,
+  "condition": "blur_30",
+  "prediction_consistency_iou": 0.7591791480073202,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 0.9336953561214762,
+    "Pants": 0.8871970369728606,
+    "Belt": 0.6044012282497441,
+    "Scarf": 0.6114229706852
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}

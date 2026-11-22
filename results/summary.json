@@ -1,0 +1,42 @@
+{
+  "original": {
+    "person_count": 1.0,
+    "accessory_count": 1.0,
+    "clothing_area_ratio": 0.21853424855027442,
+    "prediction_consistency_iou": 1.0,
+    "det_ms": 627.5197800016031,
+    "parse_ms": 812.9866200091783
+  },
+  "dark_07": {
+    "person_count": 1.0,
+    "accessory_count": 0.8,
+    "clothing_area_ratio": 0.21883754075824818,
+    "prediction_consistency_iou": 0.9126459559616436,
+    "det_ms": 616.0091399942758,
+    "parse_ms": 798.2801400037715
+  },
+  "dark_04": {
+    "person_count": 1.0,
+    "accessory_count": 1.2,
+    "clothing_area_ratio": 0.21977999378511312,
+    "prediction_consistency_iou": 0.8144406444421254,
+    "det_ms": 620.2072199987015,
+    "parse_ms": 806.3400000042748
+  },
+  "blur_15": {
+    "person_count": 1.0,
+    "accessory_count": 0.8,
+    "clothing_area_ratio": 0.21964268346178972,
+    "prediction_consistency_iou": 0.7066968369661379,
+    "det_ms": 638.5566999961156,
+    "parse_ms": 839.6207999961916
+  },
+  "blur_30": {
+    "person_count": 1.0,
+    "accessory_count": 0.6,
+    "clothing_area_ratio": 0.21751970460810374,
+    "prediction_consistency_iou": 0.5729323641633942,
+    "det_ms": 706.8226400006097,
+    "parse_ms": 926.3701400021091
+  }
+}

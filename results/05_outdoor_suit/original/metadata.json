@@ -1,0 +1,100 @@
+{
+  "input_sha256": "c1cb8ec3390e8ef28c6a1e69d0ad1f0c4fff3f99a489c4980f2ce5222a9f018c",
+  "width": 667,
+  "height": 1000,
+  "brightness": 1.0,
+  "blur_sigma": 0.0,
+  "threshold": 0.5,
+  "alpha": 0.45,
+  "display_classes": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+  ],
+  "models": {
+    "detection": "FasterRCNN_ResNet50_FPN_COCO_V1",
+    "parsing": "mattmdjaga/segformer_b2_clothes",
+    "parsing_revision": "584abc1e1d260e23c0fc627c5217a09b2b461046",
+    "baseline": "DeepLabV3_ResNet50_COCO_WITH_VOC_LABELS_V1"
+  },
+  "versions": {
+    "python": "3.13.3",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "transformers": "4.57.6"
+  },
+  "device": "cpu",
+  "detection_min_size": 480,
+  "detection_max_size": 800,
+  "timings": {
+    "detection_ms": 654.6325999952387,
+    "parsing_ms": 846.7589000065345,
+    "baseline_ms": 1897.2136999946088,
+    "pipeline_ms": 1606.144299992593
+  },
+  "detections": [
+    {
+      "label_id": 1,
+      "label": "person",
+      "score": 0.999346911907196,
+      "box": [
+        179.01171875,
+        101.28270721435547,
+        609.2300415039062,
+        975.7988891601562
+      ]
+    },
+    {
+      "label_id": 32,
+      "label": "tie",
+      "score": 0.9945195317268372,
+      "box": [
+        278.8128662109375,
+        345.3502197265625,
+        359.5755920410156,
+        705.51416015625
+      ]
+    }
+  ],
+  "clothing_classes": [
+    {
+      "id": 4,
+      "name": "Upper-clothes",
+      "pixels": 173438
+    },
+    {
+      "id": 6,
+      "name": "Pants",
+      "pixels": 41142
+    },
+    {
+      "id": 8,
+      "name": "Belt",
+      "pixels": 1954
+    },
+    {
+      "id": 17,
+      "name": "Scarf",
+      "pixels": 8784
+    }
+  ],
+  "clothing_area_ratio": 0.337808095952024,
+  "condition": "original",
+  "prediction_consistency_iou": 1.0,
+  "per_class_prediction_consistency_iou": {
+    "Upper-clothes": 1.0,
+    "Pants": 1.0,
+    "Belt": 1.0,
+    "Scarf": 1.0
+  },
+  "timing_repeats": 3,
+  "timing_aggregation": "median; models warmed up; baseline single run"
+}
