@@ -4,4 +4,5 @@ __pycache__/
 .venv/
 .streamlit/secrets.toml
 results/custom/
+history/
 *.part
