@@ -1,0 +1,43 @@
+{
+  "references": {
+    "01_street_bag.json": "458e529e1fa92c857c265197b5d4ef94c07f311662c30ce0c781a1e2a0051276",
+    "02_dress.json": "4e1d7ddd27d0f9c9716a164bec5a145526c7830197a79b8544413c184cae8edf",
+    "03_street_outfit.json": "7b46c3fd761eb2eaf3f48b0fe5f8adc7cea20c700b7d75250665172a7b27c534",
+    "04_studio_suit.json": "14c58d22b5c638722c5193b38dee73014225269d21dbb3bac92bd5292e1f6e8e",
+    "05_outdoor_suit.json": "96abf9a58c5afcbf7604fa863d7c10c16c34965599a2e1431cb6bf6c9d38449a"
+  },
+  "predictions": {
+    "01_street_bag__original.png": "95e663229e2e60a93c5383396bf2f1a39bacc8b7762c374333c4d2e0f0716a96",
+    "01_street_bag__dark_07.png": "47079dd86ed653489bac4c2b375f2576ccc64ef75d8f37024c6794d62ca6069b",
+    "01_street_bag__dark_04.png": "c322529d411d56c999f4571a53841a9b5bfb29041735c794c210a7cc8fc33608",
+    "01_street_bag__blur_15.png": "4c2be7b13af9ff22742cf6e025f191ca41aba7f196b9201a32dc013d6c832098",
+    "01_street_bag__blur_30.png": "991c3bf2162b36663efc274decc4fa3fd9624d5d7a2fc7a8ab90838949a8dd1e",
+    "02_dress__original.png": "6e01c56bed9b480acfa0a29bb1a0571bfc7d12159e006abceee53ce0dbda1ae7",
+    "02_dress__dark_07.png": "9163689efd21d9b9a145c78275bc9be02ffb48be464f835447af9ab6389796f7",
+    "02_dress__dark_04.png": "29456263ccafdd8991009ee29b8a90a0fbd675a0d4764e43791d61e4568f6bc8",
+    "02_dress__blur_15.png": "6508335621c57dcbd404cb1963865798fd236f74cfcf7281e36d07f2f24c3527",
+    "02_dress__blur_30.png": "6cd46b522ac03e3f5fcc5c1efaea1df4d80d2177d980dd9add09f192af993d75",
+    "03_street_outfit__original.png": "3a4dcfc653cbe32bb05210fb7d9d3e54be269adaf0010d003311605430747f65",
+    "03_street_outfit__dark_07.png": "0a7a6b4aa2b9a3ae19d743f66e5a1dbe3d788a89a6b8cf5f627151024726ed27",
+    "03_street_outfit__dark_04.png": "f1de34bbdb6c04cd53631d91630e17bdd56530a4246287d70f17db7e381cd179",
+    "03_street_outfit__blur_15.png": "efd7cfafec28e5df4ae09ed78cf795e06e088ff7016fe74f2bb831d7addba026",
+    "03_street_outfit__blur_30.png": "e7940582b8955cbd9f97cad550d7cf3b2ca6dd3453f490032c1d224d44f37e6e",
+    "04_studio_suit__original.png": "1adb4cfdb0c0ddc49ac89581f62ca138974193790d8e1eb50d92cbcc29efae65",
+    "04_studio_suit__dark_07.png": "95274ff86060efd417d6c34616f03fdf7aefcec830762adc24e6dbbc32123afc",
+    "04_studio_suit__dark_04.png": "22791ca02758d57da36b37f2b35cabaa271ba33a64a223ecd6ec0b28c03eb447",
+    "04_studio_suit__blur_15.png": "5285761c072785e4baed7326d5f054ca161cf10c1af69182dc52abe2bbfeee23",
+    "04_studio_suit__blur_30.png": "cc375f03755d696851b1872bf57e102e4e76eb61de3f5b3c20fb80fb636423bb",
+    "05_outdoor_suit__original.png": "cd4c2164b0105f400b5a83be40983bccf17ba551039a3dfccd0b6c2fc9046e23",
+    "05_outdoor_suit__dark_07.png": "66886599a624ed448e3c2ee3f118369871aff6bea06038e7f16a4cdba0963814",
+    "05_outdoor_suit__dark_04.png": "a0b1acbd26bade81a49e3d2d83ddf6a6efc5edd1e466707825760ab76777c5bd",
+    "05_outdoor_suit__blur_15.png": "027b3b8e503ab97e6f87f4d1e54ae7adc424977d5444ae69fd979533802cb1e0",
+    "05_outdoor_suit__blur_30.png": "96e7d06de9fc017260ee4acb24e116f9747ac0c42bb591e282fe10d601b0cc85"
+  },
+  "inputs": {
+    "01_street_bag.png": "aca11569dd427d742fa13ba25ab98c936899360e65cea69240801aaf937b4861",
+    "02_dress.png": "bf26c321e880898bff0baa2cb19255b31b234348960342ac3d1ebc00d9726041",
+    "03_street_outfit.png": "e15bd9e7b82e0d46985a1e7276bcf6514f0c14f67fd1f1318be2b69f422b055e",
+    "04_studio_suit.png": "f881ab86eddbd90be2796de0a36179c1220d173ccdd2506e878782d5ae1ad300",
+    "05_outdoor_suit.png": "8541874c7d06c0d499e51b77278e02309baac4879ed2c613031be8ba02ab1a84"
+  }
+}
